@@ -27,7 +27,7 @@
   <title>Rabia Ghafoor</title>
   <link rel="icon" type="image/png" href="./favicon.png?v=3">
 
-  <style>
+ <style>
     .btn-box {
       display: inline-block;
       border: 2px solid black;
@@ -172,6 +172,54 @@
         padding-top: 24px;
       }
     }
+
+    /* Open source portfolio */
+    #open-source { margin: 10px 0 36px; }
+    #open-source h3 { margin-bottom: 10px; }
+    #open-source .oss-intro { font-size: 16px; line-height: 1.6; margin-bottom: 18px; }
+    #open-source .oss-stats { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+    #open-source .oss-stat { flex: 1 1 125px; min-width: 0; border: 1px solid #dedede; border-radius: 8px; padding: 14px 16px; }
+    #open-source .oss-stat strong { display: block; font-size: 28px; line-height: 1.2; }
+    #open-source .oss-stat span { font-size: 14px; opacity: .8; }
+    #open-source .oss-featured { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; margin: 12px 0 20px; }
+    #open-source .oss-card { display: flex; flex-direction: column; gap: 8px; border: 1px solid #dedede; border-radius: 8px; padding: 16px; min-width: 0; overflow-wrap: anywhere; }
+    #open-source .oss-card:hover { border-color: #999; }
+    #open-source .oss-role { display: flex; align-items: flex-start; gap: 12px; margin: 16px 0 20px; }
+    #open-source .oss-role-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 44px; height: 44px; border-radius: 8px; background: #007e75; color: white; font-size: 20px; }
+    #open-source .oss-role h4 { font-size: 19px; margin: 0 0 4px; }
+    #open-source .oss-role p { margin: 0; font-size: 14px; }
+    #open-source .oss-release-icon { color: #007e75; font-size: 19px; }
+    #open-source .oss-release-link { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; color: inherit; font-size: 14px; font-weight: 600; text-decoration: underline; }
+    #open-source .oss-release-note { font-size: 14px; margin: 0; opacity: .85; }
+    body.dark-mode #open-source .oss-release-icon { color: #64d8c6; }
+    #open-source .oss-repo, #open-source .oss-meta { font-size: 13px; opacity: .8; }
+    #open-source .oss-pr-title { font-size: 16px; font-weight: 600; line-height: 1.5; color: inherit; text-decoration: none; }
+    #open-source .oss-pr-title:hover { text-decoration: underline; }
+    #open-source .oss-desc { font-size: 14px; line-height: 1.5; margin: 0; }
+    #open-source .oss-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+    #open-source .oss-state { font-size: 12px; font-weight: 600; border: 1px solid currentColor; border-radius: 20px; padding: 2px 8px; }
+    #open-source .oss-merged { color: #7542b5; }
+    #open-source .oss-open { color: #167344; }
+    #open-source .oss-closed { color: #a33b32; }
+    #open-source details { border: 1px solid #dedede; border-radius: 8px; margin: 12px 0; }
+    #open-source summary { padding: 14px 16px; font-weight: 600; cursor: pointer; }
+    #open-source .oss-group { margin: 0 16px; padding: 14px 0; border-top: 1px solid #dedede; overflow-wrap: anywhere; }
+    #open-source .oss-group h5 { font-size: 15px; margin-bottom: 8px; }
+    #open-source .oss-group ul { list-style: none; padding: 0; margin: 0; }
+    #open-source .oss-group li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 8px 0; font-size: 14px; }
+    #open-source .oss-group li a { flex: 1 1 180px; min-width: 0; color: inherit; }
+    #open-source .oss-github-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; color: inherit; font-weight: 600; text-decoration: underline; font-size: 15px; }
+    #open-source .oss-note { font-size: 13px; opacity: .8; margin-top: 10px; }
+    #open-source [hidden] { display: none !important; }
+    body.dark-mode #open-source .oss-card, body.dark-mode #open-source .oss-stat,
+    body.dark-mode #open-source details, body.dark-mode #open-source .oss-group { border-color: #555; }
+    body.dark-mode #open-source .oss-merged { color: #c5a3ff; }
+    body.dark-mode #open-source .oss-open { color: #78dca0; }
+    body.dark-mode #open-source .oss-closed { color: #ffa69e; }
+    @media (max-width: 767.98px) {
+      #open-source .oss-featured { grid-template-columns: 1fr; }
+      #open-source .oss-stat { padding: 12px; }
+    }
   </style>
 </head>
 
@@ -236,17 +284,56 @@
     </div>
 
 
-    <div class="row">
-    <div class="col-12 mb-4">
-      <h3>
-        <b>Open Source Software Contributions</b>
-      </h3>
-      
-      <h5>
-        View my contributions to Open source software 
-      </h5>
-  </div>
-</div>
+    <!-- Open source contributions: live public GitHub pull requests -->
+    <section id="open-source" aria-labelledby="oss-heading">
+      <h3 id="oss-heading"><b>Open Source Software (OSS) Contributions</b></h3>
+      <div class="oss-role">
+        <span class="oss-role-icon" aria-hidden="true"><i class="fas fa-code-branch"></i></span>
+        <div>
+          <h4>Open Source Software Engineer</h4>
+          <p><strong>Layer5</strong> &middot; Meshery</p>
+          <p>September 2026 - Present</p>
+        </div>
+      </div>
+      <p class="oss-intro">Contributing to open source software through pull requests and collaboration with project maintainers.</p>
+      <div class="oss-stats" aria-label="Contribution statistics">
+        <div class="oss-stat"><strong id="oss-total">10+</strong><span>Pull requests</span></div>
+        <div class="oss-stat" id="oss-merged-stat" hidden><strong id="oss-merged-count"></strong><span>Merged PRs</span></div>
+        <div class="oss-stat" id="oss-repos-stat" hidden><strong id="oss-repo-count"></strong><span>Repositories</span></div>
+      </div>
+      <!-- Add future verified release acknowledgments here. -->
+      <section id="oss-acknowledgments" aria-labelledby="oss-acknowledgments-heading">
+        <h5 id="oss-acknowledgments-heading">Official Release Acknowledgments</h5>
+        <p class="oss-release-note">Recognized in public Meshery's software releases as @Rabia-Ghafoor.</p>
+        <div class="oss-featured">
+          <article class="oss-card">
+            <div class="oss-repo"><i class="fas fa-check-circle oss-release-icon" aria-hidden="true"></i> Official release acknowledgment</div>
+            <h6 class="oss-pr-title mb-0">Meshery v1.0.84</h6>
+            <p class="oss-desc">Recognized as a contributor in the official release notes.</p>
+            <a class="oss-release-link" href="https://docs.meshery.io/project/releases/v1.0.84/" target="_blank" rel="noopener noreferrer" aria-label="View official release notes for Meshery v1.0.84 (opens in a new tab)">View release notes <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+          </article>
+          <article class="oss-card">
+            <div class="oss-repo"><i class="fas fa-check-circle oss-release-icon" aria-hidden="true"></i> Official release acknowledgment</div>
+            <h6 class="oss-pr-title mb-0">Meshery v1.0.80</h6>
+            <p class="oss-desc">Recognized as a contributor in the official release notes.</p>
+            <a class="oss-release-link" href="https://docs.meshery.io/project/releases/v1.0.80/" target="_blank" rel="noopener noreferrer" aria-label="View official release notes for Meshery v1.0.80 (opens in a new tab)">View release notes <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+          </article>
+          <article class="oss-card">
+            <div class="oss-repo"><i class="fas fa-check-circle oss-release-icon" aria-hidden="true"></i> Official release acknowledgment</div>
+            <h6 class="oss-pr-title mb-0">Meshery v1.0.79</h6>
+            <p class="oss-desc">Recognized as a contributor in the official release notes.</p>
+            <a class="oss-release-link" href="https://docs.meshery.io/project/releases/v1.0.79/" target="_blank" rel="noopener noreferrer" aria-label="View official release notes for Meshery v1.0.79 (opens in a new tab)">View release notes <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+          </article>
+        </div>
+      </section>
+      <details id="oss-all" hidden>
+        <summary id="oss-all-label">View all contributions</summary>
+        <div id="oss-groups"></div>
+      </details>
+      <a class="oss-github-link" href="https://github.com/search?q=is%3Apr+author%3Arabia-ghafoor+is%3Apublic+-user%3Arabia-ghafoor&amp;type=pullrequests" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> View merged pull requests in deeper detail on GitHub <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+      <p class="oss-note" id="oss-note" role="status">Loading public pull requests from GitHub. You can also use the GitHub link above.</p>
+      <noscript><p class="oss-note">Enable JavaScript for the live list, or use the GitHub link above.</p></noscript>
+    </section>
 
 <!-- Certifications -->
 <div class="row">
@@ -260,6 +347,20 @@
       </h5>
 
     <ul class="certification-list">
+      <li>
+        <strong>Advanced Technical Interview Prep (TIP103)</strong> by Codepath <br />
+        Issued Novemeber 2026<br />
+        <a href="https://certificates.codepath.org/8b394ff3-bc8e-4cff-937a-7e530d3b83ac.pdf" target="_blank" rel="noopener noreferrer">
+          Show credential
+        </a>
+      </li>
+        <li>
+        <strong>Advanced AI Open Source Capstone (AI301)</strong> by Codepath <br />
+        Issued Novemeber 2026<br />
+        <a href="https://certificates.codepath.org/43164ad8-3dc6-40c0-8626-65d79ea65280.pdf" target="_blank" rel="noopener noreferrer">
+          Show credential
+        </a>
+      </li>
 
       <li>
         <strong>Getting Started with DevOps on AWS</strong> by Amazon Web Services (AWS) <br />
@@ -296,7 +397,6 @@
       <li>
         <strong>Deploying Applications with AWS Elastic Beanstalk</strong> by Amazon Web Services (AWS) <br />
         Issued July 2024<br />
-        <strong>Skill:</strong> AWS Elastic Beanstalk<br />
         <a href="https://drive.google.com/file/d/1WtsG79OqjiKFPK-1SfrXqJNbyoZ8Se_S/view" target="_blank" rel="noopener noreferrer">
           Show credential
         </a>
@@ -428,6 +528,113 @@
         document.body.classList.toggle("dark-mode");
     }
 </script>
+  <script>
+    (async function loadOpenSource() {
+      const username = 'rabia-ghafoor';
+      // Optional: restrict to verified open source repositories, e.g. ['owner/repo'].
+      const allowedRepositories = [];
+      // Optional: pin selected PRs and add your own accurate impact descriptions.
+      // Keys are 'owner/repo#123'. Array order determines featured order.
+      const featuredKeys = [];
+      const impactDescriptions = {
+        // 'owner/repo#123': 'Explain what changed and why it matters.'
+      };
+      const $ = id => document.getElementById(id);
+      const make = (tag, cls, value) => {
+        const el = document.createElement(tag);
+        if (cls) el.className = cls;
+        if (value !== undefined) el.textContent = value;
+        return el;
+      };
+      const repository = pr => pr.repository_url.split('/repos/')[1];
+      const key = pr => repository(pr) + '#' + pr.number;
+      const status = pr => pr.pull_request.merged_at ? 'Merged' : pr.state === 'open' ? 'Open' : 'Closed';
+      const stateLabel = pr => make('span', 'oss-state oss-' + status(pr).toLowerCase(), status(pr));
+      const prLink = (pr, cls, label) => {
+        const a = make('a', cls, label);
+        a.href = pr.html_url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        return a;
+      };
+      try {
+        const query = 'is:pr is:public author:' + username + ' -user:' + username;
+        const results = [];
+        let total = 0;
+        let incomplete = false;
+        for (let page = 1; page <= 10; page++) {
+          const endpoint = 'https://api.github.com/search/issues?q=' + encodeURIComponent(query) + '&sort=created&order=desc&per_page=100&page=' + page;
+          const response = await fetch(endpoint, { headers: { Accept: 'application/vnd.github+json' } });
+          if (!response.ok) throw new Error('GitHub HTTP ' + response.status);
+          const data = await response.json();
+          if (!Array.isArray(data.items)) throw new Error('Unexpected GitHub response');
+          total = data.total_count;
+          incomplete = incomplete || data.incomplete_results;
+          results.push(...data.items);
+          if (results.length >= Math.min(total, 1000) || data.items.length < 100) break;
+        }
+        const prs = Array.from(new Map(results.filter(pr => pr.pull_request && pr.repository_url && pr.html_url &&
+          (!allowedRepositories.length || allowedRepositories.includes(repository(pr)))).map(pr => [key(pr), pr])).values());
+        if (!prs.length) {
+          $('oss-note').textContent = 'No matching public pull requests were returned. View my GitHub activity using the link above.';
+          return;
+        }
+        const groups = new Map();
+        for (const pr of prs) {
+          const repo = repository(pr);
+          if (!groups.has(repo)) groups.set(repo, []);
+          groups.get(repo).push(pr);
+        }
+        const partial = incomplete || results.length < total;
+        $('oss-total').textContent = prs.length + (partial ? '+' : '');
+        $('oss-merged-count').textContent = prs.filter(pr => status(pr) === 'Merged').length + (partial ? '+' : '');
+        $('oss-repo-count').textContent = groups.size + (partial ? '+' : '');
+        $('oss-merged-stat').hidden = false;
+        $('oss-repos-stat').hidden = false;
+
+        const pinned = featuredKeys.map(k => prs.find(pr => key(pr) === k)).filter(Boolean);
+        const candidates = [...prs.filter(pr => status(pr) === 'Merged'), ...prs.filter(pr => status(pr) !== 'Merged')];
+        const featured = [...new Set(pinned)].slice(0, 3);
+        for (const pr of candidates) {
+          if (featured.length >= 3) break;
+          if (!featured.includes(pr) && !featured.some(p => repository(p) === repository(pr))) featured.push(pr);
+        }
+        for (const pr of candidates) {
+          if (featured.length >= 3) break;
+          if (!featured.includes(pr)) featured.push(pr);
+        }
+        $('oss-featured-heading').textContent = pinned.length ? 'Featured contributions' : 'Recent contributions';
+        for (const pr of featured) {
+          const card = make('article', 'oss-card');
+          card.append(make('div', 'oss-repo', repository(pr)));
+          card.append(prLink(pr, 'oss-pr-title', pr.title));
+          if (impactDescriptions[key(pr)]) card.append(make('p', 'oss-desc', impactDescriptions[key(pr)]));
+          const meta = make('div', 'oss-meta');
+          meta.append(stateLabel(pr), make('span', '', '#' + pr.number), make('span', '', new Date(pr.created_at).toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' })));
+          card.append(meta);
+          $('oss-featured').append(card);
+        }
+        $('oss-featured-section').hidden = false;
+        $('oss-all-label').textContent = 'View all ' + prs.length + ' contributions';
+        for (const [repo, items] of [...groups].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))) {
+          const group = make('div', 'oss-group');
+          group.append(make('h5', '', repo + ' (' + items.length + ')'));
+          const list = make('ul');
+          for (const pr of items) {
+            const li = make('li');
+            li.append(prLink(pr, '', '#' + pr.number + ' ' + pr.title), stateLabel(pr));
+            list.append(li);
+          }
+          group.append(list);
+          $('oss-groups').append(group);
+        }
+        $('oss-all').hidden = false;
+        $('oss-note').textContent = (partial ? 'Partial results. ' : '') + (allowedRepositories.length ? 'Public PRs in selected repositories.' : 'Public PRs in repositories owned by others.') + ' Counts include open, merged and closed requests.';
+      } catch (error) {
+        $('oss-note').textContent = 'The live GitHub list is temporarily unavailable. Use the link above to browse my pull requests.';
+      }
+    })();
+  </script>
 </body>
 
 </html>
