@@ -515,7 +515,7 @@
     <div class="footer-copyright text-center px-3">
     
       <br />
-      <b>Last updated:</b> November 13, 2026
+      <b>Last updated:</b> <span id="last-updated"></span>
     </div>
   </footer>
 
@@ -635,6 +635,17 @@
       }
     })();
   </script>
+  <script>
+    const lastUpdated = new Date(document.lastModified);
+
+    const formattedDate = lastUpdated.toLocaleDateString("en-US", {
+        month: "long",
+        day: "numeric",
+        year: "numeric"
+    });
+
+    document.getElementById("last-updated").textContent = formattedDate;
+</script>
 </body>
 
 </html>
