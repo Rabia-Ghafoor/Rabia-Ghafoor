@@ -220,6 +220,46 @@
       #open-source .oss-featured { grid-template-columns: 1fr; }
       #open-source .oss-stat { padding: 12px; }
     }
+   /* Website footer */
+.site-footer {
+    border-top: 1px solid #dedede;
+    margin-top: 40px;
+    padding: 24px 0;
+    font-size: 15px;
+    color: #666;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.site-footer a {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Dark mode */
+body.dark-mode .site-footer {
+    border-color: #444;
+    color: #ccc;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 767.98px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
   </style>
 </head>
 
@@ -511,13 +551,17 @@
 
 
 
-  <footer class="page-footer py-5">
-    <div class="footer-copyright text-center px-3">
-    
-      <br />
-      <b>Last updated:</b> <span id="last-updated"></span>
+<footer class="site-footer">
+    <div class="footer-content">
+        <span>&copy; 2026 Rabia Ghafoor. All rights reserved.</span>
+
+        <span>
+            <b>Last updated:</b> <span id="last-updated"></span>
+        </span>
+
+        <a href="#site-header">Back to top &uarr;</a>
     </div>
-  </footer>
+</footer>
 
   </div><!-- Writing samples container -->
   </div><!-- Main container -->
