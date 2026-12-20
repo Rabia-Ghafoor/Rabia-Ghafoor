@@ -1,6 +1,8 @@
-I'm an Open Source Software (OSS) Software engineer at Layer5 focused on full-stack software engineering , infrastructure, and developer tooling, with interests in ultra low-latency systems and performance optimisation. I bring around 2 YOE in Software Engineering, and proven track record of leadership.
+I'm an Open Source Software (OSS) Software engineer at Layer5 focused on full-stack software engineering, infrastructure, and developer tooling, with interests in ultra low-latency systems and performance optimisation. I bring around 2 YOE in Software Engineering, and proven track record of leadership.
 
-To elaborate on my leadership, previously, at Indiana University, I majored in Computer Science, and was the Luddy School of Engineering's commencement speaker for Class of 2026, and helped run, INgineering at IU, a student led organization that fosters innovation and technical acumen among engineering students, as the President, for 3 years. 
+To elaborate on my leadership, previously, at Indiana University, I helped run, INgineering at IU, a student led organization that fosters innovation and technical acumen among engineering students, as the President, for 3 years. 
+
+In terms of my academic background, I graduated from Indiana University with a major in Computer Science, and was the Luddy School of Engineering's commencement speaker for Class of 2026. 
 
 Additionally, also served as the President of the Luddy Hackathon Third Edition, the largest hackathon in history of IU Luddy, since its inception in the year 2000, and IU Bloomington, in terms of sponsors, problems cases and overall reach. 
 
